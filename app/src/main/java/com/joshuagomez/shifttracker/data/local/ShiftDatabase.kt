@@ -27,7 +27,7 @@ abstract class ShiftDatabase : RoomDatabase() {
                     context.applicationContext,
                     ShiftDatabase::class.java,
                     "shift_tracker.db"
-                ).fallbackToDestructiveMigration(false)
+                ).fallbackToDestructiveMigration()
                     .build()
                     .also { INSTANCE = it }
             }
