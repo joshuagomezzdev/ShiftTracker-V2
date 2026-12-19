@@ -556,7 +556,7 @@ fun DashboardScreen(
                     )
                 }
                 Spacer(modifier = Modifier.height(12.dp))
-                val recent = state.shiftRows.take(3)
+                val recent: List<ShiftSummaryRow> = state.shiftRows.take(3)
                 if (recent.isEmpty()) {
                     Text(
                         text = "No shifts logged yet. Tap Clock In or Log Shift to begin.",
@@ -565,7 +565,7 @@ fun DashboardScreen(
                     )
                 } else {
                     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                        recent.forEach { row ->
+                        recent.forEach { row: ShiftSummaryRow ->
                             RecentShiftRowItem(row = row, onClick = onOpenHistory)
                         }
                     }
