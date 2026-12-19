@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.sp
 import com.joshuagomez.shifttracker.data.model.ShiftSummaryRow
 import com.joshuagomez.shifttracker.domain.ShiftCalculator
 import com.joshuagomez.shifttracker.ui.components.*
+import com.joshuagomez.shifttracker.ui.viewmodel.ShiftUiState
 import com.joshuagomez.shifttracker.ui.theme.ShiftPalette
 import com.joshuagomez.shifttracker.ui.theme.TabularAmountStyle
 import java.math.BigDecimal
