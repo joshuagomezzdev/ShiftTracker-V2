@@ -176,9 +176,9 @@ class ExcelExporter(private val context: Context) {
             val textCenterStyle = dataCellStyle(HorizontalAlignment.CENTER)
             val textLeftStyle = dataCellStyle(HorizontalAlignment.LEFT)
             val hoursStyle = dataCellStyle(HorizontalAlignment.RIGHT, "0.00")
-            val currencyStyle = dataCellStyle(HorizontalAlignment.RIGHT, ""₡"#,##0.00")
+              val currencyStyle = dataCellStyle(HorizontalAlignment.RIGHT, "\"₡\"#,##0.00")
             val totalHoursStyle = dataCellStyle(HorizontalAlignment.RIGHT, "0.00", isBold = true)
-            val totalCurrencyStyle = dataCellStyle(HorizontalAlignment.RIGHT, ""₡"#,##0.00", isBold = true)
+              val totalCurrencyStyle = dataCellStyle(HorizontalAlignment.RIGHT, "\"₡\"#,##0.00", isBold = true)
             val totalLabelStyle = dataCellStyle(HorizontalAlignment.RIGHT, isBold = true)
 
             // Banner row (Row 0)
