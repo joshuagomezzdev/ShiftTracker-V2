@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Shift Tracker</string>
+    <string name="clock_in">CLOCK IN</string>
+    <string name="clock_out">CLOCK OUT</string>
+    <string name="status_working">WORKING</string>
+    <string name="status_not_working">NOT WORKING</string>
+    <string name="about_title">Shift Tracker</string>
+    <string name="about_version">Version 1.0.0</string>
+    <string name="about_credit">Made by Joshua Gómez</string>
+    <string name="file_provider_authority">com.joshuagomez.shifttracker.fileprovider</string>
+</resources>
